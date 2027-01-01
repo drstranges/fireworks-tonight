@@ -1,0 +1,21 @@
+name: Report a problem
+description: Something in the game doesn't work as it should
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read what you write here. Please leave out your email address, order numbers and anything else that is private. For questions about a purchase, write to us by email instead. The address is on the [support page](https://drstranges.github.io/fireworks-tonight/support.html).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect? A picture of the screen helps.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Your phone or tablet
+      placeholder: Pixel 10 Pro, Android 17
+    validations:
+      required: true

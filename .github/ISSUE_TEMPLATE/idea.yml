@@ -1,0 +1,10 @@
+name: Suggest an idea
+description: Something you would like to see in the game
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: Everyone can read what you write here, so please leave out anything private.
+    validations:
+      required: true

@@ -5,22 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
 <title>Fireworks Tonight</title>
+<meta name="description" content="One match. Several fireworks. Make them all go off at the same moment.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://drstranges.github.io/fireworks-tonight/">
+<meta property="og:title" content="Fireworks Tonight">
+<meta property="og:description" content="One match. Several fireworks. Make them all go off at the same moment.">
+<meta property="og:image" content="https://drstranges.github.io/fireworks-tonight/preview.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 body{margin:0;background:#060917;color:#ffecd0;font:1.05rem/1.65 system-ui,sans-serif}
 main{max-width:40rem;margin:0 auto;padding:3rem 1.25rem 4rem}
 h1{font:italic 2.5rem/1.15 "Bodoni 72","Bodoni MT",Didot,Georgia,serif}
 h2{font-size:1.2rem;margin-top:2rem}
 a{color:#ffb84d}
-img{border-radius:22%}
+.icon{border-radius:22%}
+.stores{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:1.75rem 0}
+.store{background:#ffb84d;color:#060917;font-weight:700;text-decoration:none;padding:.8rem 1.5rem;border-radius:2rem}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin:2rem 0}
+.shots img{width:100%;height:auto;border-radius:.75rem;display:block}
 </style>
 </head>
 <body>
 <main>
-<img src="icon.png" width="112" height="112" alt="">
+<img class="icon" src="icon.png" width="112" height="112" alt="">
 <h1>Fireworks Tonight</h1>
-<p>One match. Several fireworks. Make them all go off at the same moment.</p>
-<p>A daily fuse puzzle for Android. iPhone and iPad come next.</p>
-<p><a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
+<p>One match. Several fireworks. Make them all go off at the same moment. A new puzzle every evening, the same for everyone.</p>
+<div class="stores">
+<a class="store" href="https://play.google.com/store/apps/details?id=app.fireworkstonight.game">Get it on Google Play</a>
+<span>Coming soon to iPhone and iPad</span>
+</div>
+<div class="shots">
+<img src="1.jpg" width="540" height="960" alt="Drawing fuses from one match to every firework">
+<img src="2.jpg" width="540" height="960" alt="The fuses burn down">
+<img src="3.jpg" width="540" height="960" alt="All the fireworks go off together over the water">
+</div>
+<p><a href="https://github.com/drstranges/fireworks-tonight/issues/new/choose">Report a problem or suggest an idea</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy policy</a></p>
 </main>
 </body>
 </html>
